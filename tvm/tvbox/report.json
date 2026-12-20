@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T05:29:54.584Z",
+  "generatedAt": "2026-12-20T12:45:04.369Z",
   "summary": {
     "upstreams": 4,
-    "androidSites": 798,
+    "androidSites": 799,
     "macosSites": 169,
     "sharedSites": 169,
     "jarFiles": 84,
-    "unsupportedOnMacOS": 4569,
-    "filteredSites": 4481,
+    "unsupportedOnMacOS": 4501,
+    "filteredSites": 4396,
     "filteredEntries": 12,
-    "speedRankings": 26,
-    "fastSites": 24,
-    "fastHttpSites": 14,
-    "fastMeasuredSites": 13,
+    "speedRankings": 24,
+    "fastSites": 23,
+    "fastHttpSites": 13,
+    "fastMeasuredSites": 12,
     "fastJarSites": 10,
-    "macosFastSites": 24,
-    "macosFastHttpSites": 14,
-    "macosFastMeasuredSites": 13,
+    "macosFastSites": 23,
+    "macosFastHttpSites": 13,
+    "macosFastMeasuredSites": 12,
     "macosFastJavaScriptSites": 10,
     "speedProbeMaxCandidates": 80,
     "speedRankingPolicy": "HTTP 源先按连通预检筛选候选，再按 rankScoreMs 排序；rankScoreMs = scoreMs - qualityBoostMs，scoreMs = searchMs + avgPlaybackMs。",
@@ -82,10 +82,16 @@
           "error": "adult-content"
         },
         {
-          "name": "影视仓",
-          "url": "http://xn--5mqx81b535a.com/",
+          "name": "少儿频道",
+          "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
           "status": "error",
-          "error": "连接失败"
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 155,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":155}"
+          }
         },
         {
           "name": "王二小",
@@ -97,48 +103,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 585,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":585}"
-          }
-        },
-        {
-          "name": "饭太硬",
-          "url": "https://qist.wyfc.qzz.io/fty.json",
-          "resolvedUrl": "https://qist.wyfc.qzz.io/fty.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 49,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 62,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":62}"
-          }
-        },
-        {
-          "name": "潇洒",
-          "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
-          "resolvedUrl": "https://qist.wyfc.qzz.io/xiaosa/api.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 111,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 127,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":127}"
-          }
-        },
-        {
-          "name": "少儿频道",
-          "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
-          "status": "error",
-          "error": "HTTP 429",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 131,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":131}"
+            "ms": 670,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":670}"
           }
         },
         {
@@ -151,22 +117,36 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 919,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":919}"
+            "ms": 715,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":715}"
           }
         },
         {
-          "name": "二月红接口",
-          "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-          "resolvedUrl": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+          "name": "饭太硬",
+          "url": "https://qist.wyfc.qzz.io/fty.json",
+          "resolvedUrl": "https://qist.wyfc.qzz.io/fty.json",
           "status": "ok",
           "format": "json",
-          "sites": 34,
+          "sites": 49,
           "check": {
             "ok": true,
-            "code": 206,
-            "ms": 7980,
-            "message": "{\"status\":\"ok\",\"code\":206,\"ms\":7980}"
+            "code": 200,
+            "ms": 631,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":631}"
+          }
+        },
+        {
+          "name": "潇洒",
+          "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+          "resolvedUrl": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 111,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 678,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":678}"
           }
         },
         {
@@ -179,8 +159,20 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 905,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":905}"
+            "ms": 695,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":695}"
+          }
+        },
+        {
+          "name": "影视仓",
+          "url": "http://xn--5mqx81b535a.com/",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 313,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":313}"
           }
         },
         {
@@ -193,22 +185,22 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 666,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":666}"
+            "ms": 745,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":745}"
           }
         },
         {
-          "name": "tvbox使用问题&配置源失效请关注公众号 bcoder 进行留言",
-          "url": "https://tvbox.clbug.com/user.php#",
-          "resolvedUrl": "https://9280.kstore.vip/newwex.json",
+          "name": "二月红接口",
+          "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+          "resolvedUrl": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
           "status": "ok",
-          "format": "html-link:json",
-          "sites": 97,
+          "format": "json",
+          "sites": 34,
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 239,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":239}"
+            "ms": 2708,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":2708}"
           }
         },
         {
@@ -221,36 +213,22 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 56,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":56}"
+            "ms": 67,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":67}"
           }
         },
         {
-          "name": "ok",
-          "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
-          "resolvedUrl": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
+          "name": "tvbox使用问题&配置源失效请关注公众号 bcoder 进行留言",
+          "url": "https://tvbox.clbug.com/user.php#",
+          "resolvedUrl": "https://9280.kstore.vip/newwex.json",
           "status": "ok",
-          "format": "json",
-          "sites": 1,
+          "format": "html-link:json",
+          "sites": 97,
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 11,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":11}"
-          }
-        },
-        {
-          "name": "my interface",
-          "url": "http://124.223.214.31:8/api.json",
-          "resolvedUrl": "http://124.223.214.31:8/api.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 2,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 629,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":629}"
+            "ms": 260,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":260}"
           }
         },
         {
@@ -263,8 +241,22 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1039,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1039}"
+            "ms": 1082,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1082}"
+          }
+        },
+        {
+          "name": "ok",
+          "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
+          "resolvedUrl": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
+          "status": "ok",
+          "format": "json",
+          "sites": 1,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 14,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":14}"
           }
         },
         {
@@ -277,8 +269,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 398,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":398}"
+            "ms": 1482,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1482}"
           }
         },
         {
@@ -291,36 +283,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 273,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":273}"
-          }
-        },
-        {
-          "name": "牛儿",
-          "url": "https://9280.kstore.space/wex.json",
-          "resolvedUrl": "https://9280.kstore.space/wex.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 97,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 572,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":572}"
-          }
-        },
-        {
-          "name": "xn--6orr3pi6g9uu",
-          "url": "http://xn--6orr3pi6g9uu.top/",
-          "resolvedUrl": "https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/api.json",
-          "status": "ok",
-          "format": "html-link:json",
-          "sites": 106,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 236,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":236}"
+            "ms": 321,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":321}"
           }
         },
         {
@@ -333,8 +297,50 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 592,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":592}"
+            "ms": 621,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":621}"
+          }
+        },
+        {
+          "name": "xn--6orr3pi6g9uu",
+          "url": "http://xn--6orr3pi6g9uu.top/",
+          "resolvedUrl": "https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/api.json",
+          "status": "ok",
+          "format": "html-link:json",
+          "sites": 106,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 269,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":269}"
+          }
+        },
+        {
+          "name": "牛儿",
+          "url": "https://9280.kstore.space/wex.json",
+          "resolvedUrl": "https://9280.kstore.space/wex.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 97,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 573,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":573}"
+          }
+        },
+        {
+          "name": "my interface",
+          "url": "http://124.223.214.31:8/api.json",
+          "resolvedUrl": "http://124.223.214.31:8/api.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 2,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 1675,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1675}"
           }
         },
         {
@@ -347,21 +353,41 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 617,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":617}"
+            "ms": 640,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":640}"
           }
         },
         {
           "name": "https://700sjro44343.vicp.fun/eggp/0615/tv.php",
           "url": "https://700sjro44343.vicp.fun/eggp/0615/tv.php",
           "status": "error",
-          "error": "read ECONNRESET",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
           "check": {
             "ok": true,
-            "code": 302,
-            "ms": 2274,
-            "message": "{\"status\":\"ok\",\"code\":302,\"ms\":2274}"
+            "code": 200,
+            "ms": 1580,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1580}"
           }
+        },
+        {
+          "name": "饭太硬",
+          "url": "http://fty.888484.xyz/tv",
+          "resolvedUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp",
+          "status": "ok",
+          "format": "html-link:embedded-base64",
+          "sites": 49,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 44,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":44}"
+          }
+        },
+        {
+          "name": "GG影视",
+          "url": "https://raw.giteeusercontent.com/junge8888/little-second-brother-999/raw/master/aiwex.json",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":2990}"
         },
         {
           "name": "金鹰",
@@ -373,26 +399,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1999,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1999}"
-          }
-        },
-        {
-          "name": "GG影视",
-          "url": "https://raw.giteeusercontent.com/junge8888/little-second-brother-999/raw/master/aiwex.json",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":4174}"
-        },
-        {
-          "name": "蚂蚁",
-          "url": "https://www.mayi520.org/",
-          "status": "error",
-          "error": "connect ECONNREFUSED 127.0.0.1:443",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 12,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":12}"
+            "ms": 1907,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1907}"
           }
         },
         {
@@ -405,17 +413,15 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 90,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":90}"
+            "ms": 80,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":80}"
           }
         },
         {
-          "name": "饭太硬",
-          "url": "http://fty.888484.xyz/tv",
-          "resolvedUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp",
-          "status": "ok",
-          "format": "html-link:embedded-base64",
-          "sites": 49,
+          "name": "蚂蚁",
+          "url": "https://www.mayi520.org/",
+          "status": "error",
+          "error": "connect ECONNREFUSED 127.0.0.1:443",
           "check": {
             "ok": true,
             "code": 200,
@@ -431,8 +437,107 @@
           "check": {
             "ok": true,
             "code": 403,
-            "ms": 34,
-            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":34}"
+            "ms": 33,
+            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":33}"
+          }
+        },
+        {
+          "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】",
+          "url": "http://124.223.214.31:16/8888",
+          "resolvedUrl": "http://124.223.214.31:16/8888",
+          "status": "ok",
+          "format": "json",
+          "sites": 27,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 637,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":637}"
+          }
+        },
+        {
+          "name": "11",
+          "url": "https://ghfast.top/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt",
+          "status": "error",
+          "error": "连接失败"
+        },
+        {
+          "name": "liu123",
+          "url": "http://xhztv.top/dc",
+          "resolvedUrl": "http://xhztv.top/dc/",
+          "status": "ok",
+          "format": "warehouse:json",
+          "entries": [
+            {
+              "name": "🍯毒盒",
+              "url": "https://xn--8owq8u.com/tv",
+              "status": "error",
+              "error": "getaddrinfo ENOTFOUND xn--8owq8u.com"
+            },
+            {
+              "name": "🐔肥猫",
+              "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/%E6%8E%A5%E5%8F%A3%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
+              "status": "error",
+              "error": "HTTP 404"
+            },
+            {
+              "name": "🍯PG线路",
+              "url": "https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json",
+              "status": "error",
+              "error": "HTTP 403"
+            },
+            {
+              "name": "🍯影视仓",
+              "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
+              "status": "error",
+              "error": "HTTP 401"
+            },
+            {
+              "name": "🚀小盒子",
+              "url": "http://xhztv.top/xhz",
+              "resolvedUrl": "http://xhztv.top/xhz/",
+              "status": "ok",
+              "format": "json",
+              "sites": 54
+            },
+            {
+              "name": "🐟 摸 鱼",
+              "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top/",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            }
+          ],
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 731,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":731}"
+          }
+        },
+        {
+          "name": "tvbox",
+          "url": "https://tv.nxog.top/apitv.php?id=2",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":128}"
+        },
+        {
+          "name": "我的欧歌",
+          "url": "https://xn--dkw0c.e.nxog.top/apitv.php?id=20",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":144}"
+        },
+        {
+          "name": "香雅情",
+          "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+          "resolvedUrl": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 48,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 253,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":253}"
           }
         },
         {
@@ -445,68 +550,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 307,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":307}"
-          }
-        },
-        {
-          "name": "11",
-          "url": "https://ghfast.top/raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/shiba1.txt",
-          "status": "error",
-          "error": "连接失败"
-        },
-        {
-          "name": "香雅情",
-          "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-          "resolvedUrl": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 48,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 17,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":17}"
-          }
-        },
-        {
-          "name": "tvbox",
-          "url": "https://tv.nxog.top/apitv.php?id=2",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":148}"
-        },
-        {
-          "name": "我的欧歌",
-          "url": "https://xn--dkw0c.e.nxog.top/apitv.php?id=20",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":547}"
-        },
-        {
-          "name": "【8月8日】最新【影视仓】高清【1080P】高速接口地址【支持弹幕】",
-          "url": "http://124.223.214.31:16/8888",
-          "resolvedUrl": "http://124.223.214.31:16/8888",
-          "status": "ok",
-          "format": "json",
-          "sites": 27,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 708,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":708}"
-          }
-        },
-        {
-          "name": "饭太硬",
-          "url": "http://fty.333232.xyz/tv",
-          "resolvedUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp",
-          "status": "ok",
-          "format": "html-link:embedded-base64",
-          "sites": 49,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 128,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":128}"
+            "ms": 51,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":51}"
           }
         },
         {
@@ -519,8 +564,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 25,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":25}"
+            "ms": 17,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":17}"
           }
         },
         {
@@ -533,8 +578,28 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 90,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":90}"
+            "ms": 1069,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1069}"
+          }
+        },
+        {
+          "name": "01",
+          "url": "https://pz.v88.qzz.io/?format=2&source=full",
+          "status": "error",
+          "error": "连接失败"
+        },
+        {
+          "name": "2",
+          "url": "https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json",
+          "resolvedUrl": "https://raw.giteeusercontent.com/fuleishu/fulei/raw/master/fuleixyx.json?signature=KQ17Y5PKTB7e7I5PbirQZNqDXiLDK6gAQUarspJ0YbOAI4YLuh09k3Ddpt9ybIfhPMUUQFS-7oTQzheNW4gZ1DeBgoTDb5Ndv3ZTkuz16-aQ9e4MXQqs6YLlVevh-5WeP20LaPqp8VSvAl47vwf7Teumx8PzYpkzHj-Mg1DBXn-HP-SYMWGqdtW867DRCMbjYTuayUqLuvCUNeHG2TzAU0_6Pp0OOdHKzFgCNh4hRwAhdYET_nMBcKSClp5czwGh7nr74uplGAk2XlenZyS5oRXzHH8_LFvVAf-nagE%3D",
+          "status": "ok",
+          "format": "json",
+          "sites": 100,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 5328,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":5328}"
           }
         },
         {
@@ -547,8 +612,22 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 556,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":556}"
+            "ms": 668,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":668}"
+          }
+        },
+        {
+          "name": "apple",
+          "url": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
+          "resolvedUrl": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 71,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 19,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":19}"
           }
         },
         {
@@ -600,48 +679,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 9,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":9}"
-          }
-        },
-        {
-          "name": "01",
-          "url": "https://pz.v88.qzz.io/?format=2&source=full",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 335,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":335}"
-          }
-        },
-        {
-          "name": "apple",
-          "url": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
-          "resolvedUrl": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 71,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 23,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":23}"
-          }
-        },
-        {
-          "name": "2",
-          "url": "https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json",
-          "resolvedUrl": "https://raw.giteeusercontent.com/fuleishu/fulei/raw/master/fuleixyx.json?signature=jKn5Biz05IcHcrP8oJu91ghDHDgdKa1v7KldeIzwdwpfAMf5eTrBUfamnT0wECbDpmsJEG3TyJ2EKbvvgG5_oXYx0it9mOeYXZW-tEMvalCM23E0rMKYD2stAInTKNR8OBp4vE1dqkvwjLvJkv3EfcxRe9Bvn8rRjnd9poh30GPJGRELIFpQy5maGsPEzH6gSFYogj1CAUMr8Nm4JQ6fMVJaFi6l19IXW69giRR_4iOMVugoNQgK4tm5fnGBCaYyVuQyQRnIYBKKIHNSkOmsQI1DkAn2N0okOKDxJA0%3D",
-          "status": "ok",
-          "format": "json",
-          "sites": 100,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 6017,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":6017}"
+            "ms": 119,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":119}"
           }
         },
         {
@@ -652,8 +691,22 @@
           "check": {
             "ok": true,
             "code": 403,
-            "ms": 247,
-            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":247}"
+            "ms": 158,
+            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":158}"
+          }
+        },
+        {
+          "name": "饭太硬",
+          "url": "http://fty.333232.xyz/tv",
+          "resolvedUrl": "https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp",
+          "status": "ok",
+          "format": "html-link:embedded-base64",
+          "sites": 49,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 354,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":354}"
           }
         },
         {
@@ -664,61 +717,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 147,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":147}"
-          }
-        },
-        {
-          "name": "liu123",
-          "url": "http://xhztv.top/dc",
-          "resolvedUrl": "http://xhztv.top/dc/",
-          "status": "ok",
-          "format": "warehouse:json",
-          "entries": [
-            {
-              "name": "🐔肥猫",
-              "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/%E6%8E%A5%E5%8F%A3%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
-              "status": "error",
-              "error": "HTTP 404"
-            },
-            {
-              "name": "🍯毒盒",
-              "url": "https://xn--8owq8u.com/tv",
-              "status": "error",
-              "error": "getaddrinfo ENOTFOUND xn--8owq8u.com"
-            },
-            {
-              "name": "🍯PG线路",
-              "url": "https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json",
-              "status": "error",
-              "error": "HTTP 403"
-            },
-            {
-              "name": "🍯影视仓",
-              "url": "https://download.kstore.space/download/2883/nzk/nzk0722.json",
-              "status": "error",
-              "error": "HTTP 401"
-            },
-            {
-              "name": "🚀小盒子",
-              "url": "http://xhztv.top/xhz",
-              "resolvedUrl": "http://xhztv.top/xhz/",
-              "status": "ok",
-              "format": "json",
-              "sites": 54
-            },
-            {
-              "name": "🐟 摸 鱼",
-              "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top/",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            }
-          ],
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 711,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":711}"
+            "ms": 124,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":124}"
           }
         },
         {
@@ -731,8 +731,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 34,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":34}"
+            "ms": 332,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":332}"
           }
         },
         {
@@ -745,32 +745,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 18,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":18}"
-          }
-        },
-        {
-          "name": "宝盒VIP",
-          "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 20,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":20}"
-          }
-        },
-        {
-          "name": "欧哥",
-          "url": "https://tv.nxog.top/m",
-          "status": "error",
-          "error": "HTTP 403",
-          "check": {
-            "ok": true,
-            "code": 403,
-            "ms": 184,
-            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":184}"
+            "ms": 19,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":19}"
           }
         },
         {
@@ -781,8 +757,32 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 79,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":79}"
+            "ms": 91,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":91}"
+          }
+        },
+        {
+          "name": "欧哥",
+          "url": "https://tv.nxog.top/m",
+          "status": "error",
+          "error": "HTTP 403",
+          "check": {
+            "ok": true,
+            "code": 403,
+            "ms": 157,
+            "message": "{\"status\":\"ok\",\"code\":403,\"ms\":157}"
+          }
+        },
+        {
+          "name": "宝盒VIP",
+          "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 14,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":14}"
           }
         },
         {
@@ -793,22 +793,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 33,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":33}"
-          }
-        },
-        {
-          "name": "00000",
-          "url": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json",
-          "resolvedUrl": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 67,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 33,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":33}"
+            "ms": 48,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":48}"
           }
         },
         {
@@ -821,8 +807,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 427,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":427}"
+            "ms": 1033,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1033}"
           }
         },
         {
@@ -833,15 +819,9 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 16,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":16}"
+            "ms": 14,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":14}"
           }
-        },
-        {
-          "name": "青苹果",
-          "url": "https://xn--biib-rp5imh.v.nxog.top/apitv.php",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":135}"
         },
         {
           "name": "直播电视IPV4",
@@ -851,110 +831,15 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 73,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":73}"
+            "ms": 178,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":178}"
           }
         },
         {
-          "name": "https://www.ls660.com/TV/feimao.json",
-          "url": "https://www.ls660.com/TV/feimao.json",
-          "resolvedUrl": "https://www.ls660.com/TV/feimao.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 49,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 3621,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":3621}"
-          }
-        },
-        {
-          "name": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
-          "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+          "name": "青苹果",
+          "url": "https://xn--biib-rp5imh.v.nxog.top/apitv.php",
           "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":397}"
-        },
-        {
-          "name": "极速",
-          "url": "https://jszyapi.com/api.php/provide/vod/at/json",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 245,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":245}"
-          }
-        },
-        {
-          "name": "月光宝盒",
-          "url": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
-          "resolvedUrl": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
-          "status": "error",
-          "format": "warehouse:json",
-          "entries": [
-            {
-              "name": "⚽胖鸭〔多条线路〕",
-              "url": "https://agit.ai/cyl518/yl/raw/branch/master/ml.json",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            },
-            {
-              "name": "🌙月光宝盒家庭版〔多条线路〕",
-              "url": "https://jihulab.com/ygbh1/box/-/raw/main/%E6%9C%88%E5%85%89%E5%AE%9D%E7%9B%92",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            },
-            {
-              "name": "💖肥猫Panda〔多条线路〕",
-              "url": "http://xn--ihqu10cn4c.xn--z7x900a.love:63/%E6%8E%A5%E5%8F%A3%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
-              "status": "error",
-              "error": "getaddrinfo ENOTFOUND xn--ihqu10cn4c.xn--z7x900a.love"
-            },
-            {
-              "name": "🏄️荷城茶秀〔多条线路〕",
-              "url": "http://rihou.cc:88/%E8%8D%B7%E5%9F%8E%E8%8C%B6%E7%A7%80",
-              "status": "error",
-              "error": "getaddrinfo ENOTFOUND rihou.cc"
-            },
-            {
-              "name": "💖饭太硬〔多条线路〕",
-              "url": "http://xn--sss604efuw.top/tv",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            },
-            {
-              "name": "🚀香雅情线路〔多条线路〕",
-              "url": "https://ghproxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
-              "status": "error",
-              "error": "HTTP 403"
-            }
-          ],
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 598,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":598}"
-          }
-        },
-        {
-          "name": "自己修改",
-          "url": "https://jihulab.com/fyouhai/tvbox/-/raw/main/%E8%87%AA%E5%B7%B1%E4%BF%AE%E6%94%B9.json",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":306}"
-        },
-        {
-          "name": "11",
-          "url": "http://a.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8Capp&mz=index&jar=index&123&b=tv",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 73,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":73}"
-          }
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":136}"
         },
         {
           "name": "45",
@@ -977,7 +862,7 @@
               "resolvedUrl": "https://clun.top/box.json",
               "status": "ok",
               "format": "json",
-              "sites": 111
+              "sites": 110
             },
             {
               "name": "🚀6-FongMI线路",
@@ -1013,8 +898,123 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 284,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":284}"
+            "ms": 360,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":360}"
+          }
+        },
+        {
+          "name": "月光宝盒",
+          "url": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
+          "resolvedUrl": "https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json",
+          "status": "error",
+          "format": "warehouse:json",
+          "entries": [
+            {
+              "name": "⚽胖鸭〔多条线路〕",
+              "url": "https://agit.ai/cyl518/yl/raw/branch/master/ml.json",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            },
+            {
+              "name": "💖肥猫Panda〔多条线路〕",
+              "url": "http://xn--ihqu10cn4c.xn--z7x900a.love:63/%E6%8E%A5%E5%8F%A3%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96",
+              "status": "error",
+              "error": "getaddrinfo ENOTFOUND xn--ihqu10cn4c.xn--z7x900a.love"
+            },
+            {
+              "name": "🏄️荷城茶秀〔多条线路〕",
+              "url": "http://rihou.cc:88/%E8%8D%B7%E5%9F%8E%E8%8C%B6%E7%A7%80",
+              "status": "error",
+              "error": "getaddrinfo ENOTFOUND rihou.cc"
+            },
+            {
+              "name": "🌙月光宝盒家庭版〔多条线路〕",
+              "url": "https://jihulab.com/ygbh1/box/-/raw/main/%E6%9C%88%E5%85%89%E5%AE%9D%E7%9B%92",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            },
+            {
+              "name": "🚀香雅情线路〔多条线路〕",
+              "url": "https://ghproxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+              "status": "error",
+              "error": "HTTP 403"
+            },
+            {
+              "name": "💖饭太硬〔多条线路〕",
+              "url": "http://xn--sss604efuw.top/tv",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            }
+          ],
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 306,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":306}"
+          }
+        },
+        {
+          "name": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+          "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":405}"
+        },
+        {
+          "name": "https://www.ls660.com/TV/feimao.json",
+          "url": "https://www.ls660.com/TV/feimao.json",
+          "resolvedUrl": "https://www.ls660.com/TV/feimao.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 49,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 711,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":711}"
+          }
+        },
+        {
+          "name": "极速",
+          "url": "https://jszyapi.com/api.php/provide/vod/at/json",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 250,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":250}"
+          }
+        },
+        {
+          "name": "自己修改",
+          "url": "https://jihulab.com/fyouhai/tvbox/-/raw/main/%E8%87%AA%E5%B7%B1%E4%BF%AE%E6%94%B9.json",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":531}"
+        },
+        {
+          "name": "00000",
+          "url": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json",
+          "resolvedUrl": "https://d.kstore.dev/download/14782/%E5%BD%B1%E8%A7%86%E4%BB%93.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 67,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 26,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":26}"
+          }
+        },
+        {
+          "name": "11",
+          "url": "http://a.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8Capp&mz=index&jar=index&123&b=tv",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 87,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":87}"
           }
         },
         {
@@ -1027,22 +1027,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 41,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":41}"
-          }
-        },
-        {
-          "name": "PG",
-          "url": "https://www.252035.xyz/p/jsm.json",
-          "resolvedUrl": "https://www.252035.xyz/p/jsm.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 74,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 203,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":203}"
+            "ms": 349,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":349}"
           }
         },
         {
@@ -1053,28 +1039,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 142,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":142}"
-          }
-        },
-        {
-          "name": "新",
-          "url": "https://xn--7gq455ajscss5d.v.nxog.top/apia?id=1",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":138}"
-        },
-        {
-          "name": "我的",
-          "url": "https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json",
-          "resolvedUrl": "https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 44,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 385,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":385}"
+            "ms": 125,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":125}"
           }
         },
         {
@@ -1087,15 +1053,29 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 108,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":108}"
+            "ms": 106,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":106}"
           }
         },
         {
-          "name": "央视",
-          "url": "http://112.27.235.94:8000/hls/1/index.m3u8",
+          "name": "新",
+          "url": "https://xn--7gq455ajscss5d.v.nxog.top/apia?id=1",
           "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":500,\"ms\":537}"
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":122}"
+        },
+        {
+          "name": "我的",
+          "url": "https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json",
+          "resolvedUrl": "https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 44,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 64,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":64}"
+          }
         },
         {
           "name": "zwz",
@@ -1105,32 +1085,32 @@
           "format": "warehouse:json",
           "entries": [
             {
+              "name": "12月接口",
+              "url": "http://124.223.214.31:1026/",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            },
+            {
               "name": "4K",
               "url": "http://124.223.214.31:924/924",
               "resolvedUrl": "http://124.223.214.31:924/924",
               "status": "ok",
               "format": "json",
               "sites": 105
-            },
-            {
-              "name": "12月接口",
-              "url": "http://124.223.214.31:1026/",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
             }
           ],
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 2040,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":2040}"
+            "ms": 2262,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":2262}"
           }
         },
         {
-          "name": "1",
-          "url": "https://gitee.com/pp-pangpang/2026/raw/master/mylive.webp",
+          "name": "央视",
+          "url": "http://112.27.235.94:8000/hls/1/index.m3u8",
           "status": "error",
-          "error": "Timeout after 10000ms"
+          "error": "{\"status\":\"fail\",\"code\":500,\"ms\":727}"
         },
         {
           "name": "广东体育",
@@ -1140,8 +1120,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 533,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":533}"
+            "ms": 259,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":259}"
           }
         },
         {
@@ -1152,14 +1132,6 @@
           "format": "warehouse:json",
           "entries": [
             {
-              "name": "🚀6-FongMI线路",
-              "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
-              "resolvedUrl": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
-              "status": "ok",
-              "format": "json",
-              "sites": 33
-            },
-            {
               "name": "🚀1-心魔在线",
               "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
               "resolvedUrl": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
@@ -1168,12 +1140,20 @@
               "sites": 151
             },
             {
+              "name": "🚀6-FongMI线路",
+              "url": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+              "resolvedUrl": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+              "status": "ok",
+              "format": "json",
+              "sites": 33
+            },
+            {
               "name": "🚀5-Clun在线",
               "url": "https://clun.top/box.json",
               "resolvedUrl": "https://clun.top/box.json",
               "status": "ok",
               "format": "json",
-              "sites": 111
+              "sites": 110
             },
             {
               "name": "🚀4-星光影库",
@@ -1201,8 +1181,58 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 34,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":34}"
+            "ms": 43,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":43}"
+          }
+        },
+        {
+          "name": "1",
+          "url": "https://gitee.com/pp-pangpang/2026/raw/master/mylive.webp",
+          "status": "error",
+          "error": "Timeout after 15000ms",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 6467,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":6467}"
+          }
+        },
+        {
+          "name": "拾光多仓",
+          "url": "http://xmbjm.fh4u.org/dc.txt",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 354,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":354}"
+          }
+        },
+        {
+          "name": "摸鱼主用二",
+          "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
+          "status": "error",
+          "error": "Timeout after 15000ms",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 433,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":433}"
+          }
+        },
+        {
+          "name": "|号线路",
+          "url": "https://cnb.cool/srka/aow/-/git/raw/main/config",
+          "resolvedUrl": "https://cnb.cool/srka/aow/-/git/raw/main/config",
+          "status": "ok",
+          "format": "embedded-base64",
+          "sites": 48,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 170,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":170}"
           }
         },
         {
@@ -1215,59 +1245,15 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 735,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":735}"
-          }
-        },
-        {
-          "name": "摸鱼主用二",
-          "url": "https://xn--ihqu10cn4c.xn--v4q818bf34b.cc/",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 401,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":401}"
-          }
-        },
-        {
-          "name": "嘎嘎好",
-          "url": "https://pastebin.com/raw/gtbKvnE1",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 27,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":27}"
+            "ms": 1148,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1148}"
           }
         },
         {
           "name": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id-3",
           "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id-3",
           "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":126}"
-        },
-        {
-          "name": "|号线路",
-          "url": "https://cnb.cool/srka/aow/-/git/raw/main/config",
-          "resolvedUrl": "https://cnb.cool/srka/aow/-/git/raw/main/config",
-          "status": "ok",
-          "format": "embedded-base64",
-          "sites": 48,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 167,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":167}"
-          }
-        },
-        {
-          "name": "欧",
-          "url": "https://xn--zq2ao005e.u.xn--dkw.xn--6qq986b3xl/apia.php?id=1",
-          "status": "error",
-          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":143}"
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":145}"
         },
         {
           "name": "接口",
@@ -1280,15 +1266,21 @@
               "name": "❤4KVIP线路❤",
               "url": "https://700sjro44343.vicp.fun/240731/one/",
               "status": "error",
-              "error": "read ECONNRESET"
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
             }
           ],
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1551,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1551}"
+            "ms": 1347,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1347}"
           }
+        },
+        {
+          "name": "欧",
+          "url": "https://xn--zq2ao005e.u.xn--dkw.xn--6qq986b3xl/apia.php?id=1",
+          "status": "error",
+          "error": "{\"status\":\"fail\",\"code\":404,\"ms\":124}"
         },
         {
           "name": "1",
@@ -1301,14 +1293,26 @@
               "name": "❤4k接口❤①",
               "url": "https://700sjro44343.vicp.fun/240731/one/",
               "status": "error",
-              "error": "read ECONNRESET"
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
             }
           ],
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1173,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1173}"
+            "ms": 1141,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1141}"
+          }
+        },
+        {
+          "name": "嘎嘎好",
+          "url": "https://pastebin.com/raw/gtbKvnE1",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 26,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":26}"
           }
         },
         {
@@ -1327,8 +1331,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 588,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":588}"
+            "ms": 577,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":577}"
           }
         },
         {
@@ -1339,20 +1343,32 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 80,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":80}"
+            "ms": 100,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":100}"
           }
         },
         {
-          "name": "拾光多仓",
-          "url": "http://xmbjm.fh4u.org/dc.txt",
+          "name": "PG",
+          "url": "https://www.252035.xyz/p/jsm.json",
+          "status": "error",
+          "error": "Timeout after 15000ms",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 986,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":986}"
+          }
+        },
+        {
+          "name": "猎人IPTV",
+          "url": "https://github.com/xisohi/CHINA-IPTV",
           "status": "error",
           "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 338,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":338}"
+            "ms": 15,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":15}"
           }
         },
         {
@@ -1365,20 +1381,20 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 406,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":406}"
+            "ms": 220,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":220}"
           }
         },
         {
-          "name": "猎人IPTV",
-          "url": "https://github.com/xisohi/CHINA-IPTV",
+          "name": "我的",
+          "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
           "status": "error",
           "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 17,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":17}"
+            "ms": 239,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":239}"
           }
         },
         {
@@ -1391,8 +1407,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 241,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":241}"
+            "ms": 333,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":333}"
           }
         },
         {
@@ -1405,8 +1421,86 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1156,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1156}"
+            "ms": 2217,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":2217}"
+          }
+        },
+        {
+          "name": "TvBox 单仓",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json",
+          "resolvedUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 16,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 46,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":46}"
+          }
+        },
+        {
+          "name": "1",
+          "url": "https://gitee.com/zhel-yong/doudou-movies--tv/blob/master/%E8%B1%86%E8%B1%86%E5%BD%B1%E8%A7%86.json",
+          "status": "error",
+          "error": "Timeout after 15000ms",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 6204,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":6204}"
+          }
+        },
+        {
+          "name": "影视仓2",
+          "url": "http://link3.cc/uuccc",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 239,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":239}"
+          }
+        },
+        {
+          "name": "接口",
+          "url": "https://android.lushunming.qzz.io/json/index.json",
+          "resolvedUrl": "https://android.lushunming.qzz.io/json/index.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 45,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 567,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":567}"
+          }
+        },
+        {
+          "name": "https://clun.top/fun.json",
+          "url": "https://clun.top/fun.json",
+          "resolvedUrl": "https://clun.top/fun.json",
+          "status": "ok",
+          "format": "json",
+          "sites": 87,
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 100,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":100}"
+          }
+        },
+        {
+          "name": "1",
+          "url": "http://xtvantsc.xyz/4gtv.json",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 142,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":142}"
           }
         },
         {
@@ -1417,12 +1511,12 @@
           "format": "warehouse:json",
           "entries": [
             {
-              "name": "5.🚀香雅情..............................公众号搜:PlayTV",
-              "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
-              "resolvedUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+              "name": "1.爱奇艺腾讯优酷高速接口【支持TVBOX/影视仓】支持V3版本..............................公众号搜:PlayTV",
+              "url": "http://47.96.82.41:5188/config.json",
+              "resolvedUrl": "http://47.96.82.41:5188/config.json",
               "status": "ok",
               "format": "json",
-              "sites": 49
+              "sites": 24
             },
             {
               "name": "6.小米..............................公众号搜:PlayTV",
@@ -1433,18 +1527,18 @@
               "sites": 21
             },
             {
-              "name": "1.爱奇艺腾讯优酷高速接口【支持TVBOX/影视仓】支持V3版本..............................公众号搜:PlayTV",
-              "url": "http://47.96.82.41:5188/config.json",
-              "resolvedUrl": "http://47.96.82.41:5188/config.json",
-              "status": "ok",
-              "format": "json",
-              "sites": 24
-            },
-            {
               "name": "3.XOXL..............................公众号搜:PlayTV",
               "url": "https://fty.xxooo.cf/tv",
               "status": "error",
               "error": "getaddrinfo ENOTFOUND fty.xxooo.cf"
+            },
+            {
+              "name": "5.🚀香雅情..............................公众号搜:PlayTV",
+              "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+              "resolvedUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json",
+              "status": "ok",
+              "format": "json",
+              "sites": 49
             },
             {
               "name": "4.TVBOX多接口..............................公众号搜:PlayTV",
@@ -1466,22 +1560,8 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 272,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":272}"
-          }
-        },
-        {
-          "name": "TvBox 单仓",
-          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json",
-          "resolvedUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 16,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 34,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":34}"
+            "ms": 265,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":265}"
           }
         },
         {
@@ -1491,6 +1571,14 @@
           "status": "ok",
           "format": "warehouse:json",
           "entries": [
+            {
+              "name": "王二小",
+              "url": "https://9280.kstore.vip/newwex.json",
+              "resolvedUrl": "https://9280.kstore.vip/newwex.json",
+              "status": "ok",
+              "format": "json",
+              "sites": 97
+            },
             {
               "name": "饭太硬（备用）",
               "url": "http://www.xn--sss604efuw.art/tv",
@@ -1508,22 +1596,14 @@
               "sites": 49
             },
             {
-              "name": "王二小",
-              "url": "https://9280.kstore.vip/newwex.json",
-              "resolvedUrl": "https://9280.kstore.vip/newwex.json",
-              "status": "ok",
-              "format": "json",
-              "sites": 97
+              "name": "肥猫",
+              "url": "http://xn--z7x900a.net/",
+              "status": "error",
+              "error": "Timeout after 15000ms"
             },
             {
               "name": "摸鱼儿",
               "url": "http://fish.y456y.com/",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            },
-            {
-              "name": "肥猫",
-              "url": "http://xn--z7x900a.net/",
               "status": "error",
               "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
             },
@@ -1539,58 +1619,81 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 1740,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1740}"
+            "ms": 1866,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1866}"
           }
         },
         {
-          "name": "https://clun.top/fun.json",
-          "url": "https://clun.top/fun.json",
-          "resolvedUrl": "https://clun.top/fun.json",
+          "name": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+          "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+          "status": "error",
+          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
+          "check": {
+            "ok": true,
+            "code": 200,
+            "ms": 14,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":14}"
+          }
+        },
+        {
+          "name": "游魂多仓",
+          "url": "https://www.iyouhun.com/tv/dc",
+          "resolvedUrl": "https://www.iyouhun.com/tv/dc",
           "status": "ok",
-          "format": "json",
-          "sites": 87,
+          "format": "warehouse:json",
+          "entries": [
+            {
+              "name": "🚀游魂┃饭太硬",
+              "url": "https://www.iyouhun.com/tv/fty",
+              "resolvedUrl": "https://www.iyouhun.com/tv/fty",
+              "status": "ok",
+              "format": "json",
+              "sites": 49
+            },
+            {
+              "name": "🚀游魂┃肥猫",
+              "url": "https://www.iyouhun.com/tv/fm",
+              "resolvedUrl": "https://www.iyouhun.com/tv/fm",
+              "status": "ok",
+              "format": "json",
+              "sites": 43
+            },
+            {
+              "name": "🚀游魂┃PG",
+              "url": "https://www.iyouhun.com/tv/pg",
+              "resolvedUrl": "https://www.iyouhun.com/tv/pg",
+              "status": "ok",
+              "format": "json",
+              "sites": 74
+            },
+            {
+              "name": "🚀游魂┃东篱",
+              "url": "https://www.iyouhun.com/tv/dongli",
+              "resolvedUrl": "https://www.iyouhun.com/tv/dongli",
+              "status": "ok",
+              "format": "json",
+              "sites": 93
+            },
+            {
+              "name": "🚀游魂┃嗷呜",
+              "url": "https://www.iyouhun.com/tv/aowu",
+              "resolvedUrl": "https://www.iyouhun.com/tv/aowu",
+              "status": "ok",
+              "format": "json",
+              "sites": 88
+            },
+            {
+              "name": "🚀游魂┃南风",
+              "url": "https://www.iyouhun.com/tv/nf",
+              "status": "error",
+              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
+            }
+          ],
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 72,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":72}"
-          }
-        },
-        {
-          "name": "我的",
-          "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 13,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":13}"
-          }
-        },
-        {
-          "name": "影视仓2",
-          "url": "http://link3.cc/uuccc",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 248,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":248}"
-          }
-        },
-        {
-          "name": "1",
-          "url": "http://xtvantsc.xyz/4gtv.json",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 151,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":151}"
+            "ms": 1433,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1433}"
           }
         },
         {
@@ -1603,118 +1706,19 @@
           "check": {
             "ok": true,
             "code": 200,
-            "ms": 203,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":203}"
-          }
-        },
-        {
-          "name": "接口",
-          "url": "https://android.lushunming.qzz.io/json/index.json",
-          "resolvedUrl": "https://android.lushunming.qzz.io/json/index.json",
-          "status": "ok",
-          "format": "json",
-          "sites": 45,
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 838,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":838}"
-          }
-        },
-        {
-          "name": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
-          "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 17,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":17}"
-          }
-        },
-        {
-          "name": "游魂多仓",
-          "url": "https://www.iyouhun.com/tv/dc",
-          "resolvedUrl": "https://www.iyouhun.com/tv/dc",
-          "status": "ok",
-          "format": "warehouse:json",
-          "entries": [
-            {
-              "name": "🚀游魂┃肥猫",
-              "url": "https://www.iyouhun.com/tv/fm",
-              "resolvedUrl": "https://www.iyouhun.com/tv/fm",
-              "status": "ok",
-              "format": "json",
-              "sites": 43
-            },
-            {
-              "name": "🚀游魂┃嗷呜",
-              "url": "https://www.iyouhun.com/tv/aowu",
-              "resolvedUrl": "https://www.iyouhun.com/tv/aowu",
-              "status": "ok",
-              "format": "json",
-              "sites": 88
-            },
-            {
-              "name": "🚀游魂┃饭太硬",
-              "url": "https://www.iyouhun.com/tv/fty",
-              "resolvedUrl": "https://www.iyouhun.com/tv/fty",
-              "status": "ok",
-              "format": "json",
-              "sites": 49
-            },
-            {
-              "name": "🚀游魂┃东篱",
-              "url": "https://www.iyouhun.com/tv/dongli",
-              "resolvedUrl": "https://www.iyouhun.com/tv/dongli",
-              "status": "ok",
-              "format": "json",
-              "sites": 93
-            },
-            {
-              "name": "🚀游魂┃PG",
-              "url": "https://www.iyouhun.com/tv/pg",
-              "resolvedUrl": "https://www.iyouhun.com/tv/pg",
-              "status": "ok",
-              "format": "json",
-              "sites": 74
-            },
-            {
-              "name": "🚀游魂┃南风",
-              "url": "https://www.iyouhun.com/tv/nf",
-              "status": "error",
-              "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接"
-            }
-          ],
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 1116,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":1116}"
-          }
-        },
-        {
-          "name": "1",
-          "url": "https://gitee.com/zhel-yong/doudou-movies--tv/blob/master/%E8%B1%86%E8%B1%86%E5%BD%B1%E8%A7%86.json",
-          "status": "error",
-          "error": "响应不是 TVBox 配置，也没有发现可用的内嵌配置链接",
-          "check": {
-            "ok": true,
-            "code": 200,
-            "ms": 5224,
-            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":5224}"
+            "ms": 7147,
+            "message": "{\"status\":\"ok\",\"code\":200,\"ms\":7147}"
           }
         }
       ],
-      "sites": 5362
+      "sites": 5286
     }
   ],
   "diagnostics": {
     "unsupportedOnMacOS": {
-      "total": 4569,
+      "total": 4501,
       "byReason": {
-        "MacOS 端没有可执行 JAR，且未匹配到 JS 迁移脚本。": 4569
+        "MacOS 端没有可执行 JAR，且未匹配到 JS 迁移脚本。": 4501
       },
       "byOrigin": {
         "1": 145,
@@ -1751,11 +1755,10 @@
         "🚀1-心魔在线": 192,
         "🚀2-饭太硬推荐": 92,
         "🚀3-小饭太硬备用": 92,
-        "🚀5-Clun在线": 128,
+        "🚀5-Clun在线": 126,
         "🚀6-FongMI线路": 52,
         "https://www.ls660.com/TV/feimao.json": 47,
         "4K": 103,
-        "PG": 66,
         "tvbox放飞": 38,
         "我的": 49,
         "|号线路": 48,
@@ -2034,20 +2037,20 @@
       ]
     },
     "filteredSites": {
-      "total": 4481,
+      "total": 4396,
       "byReason": {
         "comic-drama": 58,
         "short-drama": 164,
         "audio-book": 117,
-        "adult-content": 243,
+        "adult-content": 242,
         "kuafu": 32,
-        "aliyun-drive": 10,
-        "unreachable": 317,
-        "duplicate-api": 3540
+        "aliyun-drive": 8,
+        "unreachable": 329,
+        "duplicate-api": 3446
       },
       "byPlatform": {
-        "android": 3797,
-        "macos": 684
+        "android": 3720,
+        "macos": 676
       },
       "sample": [
         {
@@ -2386,22 +2389,22 @@
       "name": "大众资源",
       "type": 0,
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 597,
-      "rankScoreMs": 597,
+      "scoreMs": 537,
+      "rankScoreMs": 537,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 246,
-      "avgPlaybackMs": 351,
+      "searchMs": 300,
+      "avgPlaybackMs": 237,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 397,
+      "connectivityMs": 215,
       "samples": [
         {
           "vodId": "50756",
           "name": "庆余年第二季粤语",
-          "detailMs": 88,
-          "playbackOpenMs": 497,
+          "detailMs": 74,
+          "playbackOpenMs": 300,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://cdn.dzzybf2.com/20260602/Jgi8E0Ra/index.m3u8"
@@ -2409,8 +2412,8 @@
         {
           "vodId": "48999",
           "name": "庆余年 第二季",
-          "detailMs": 79,
-          "playbackOpenMs": 38,
+          "detailMs": 77,
+          "playbackOpenMs": 23,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://cdn.dzzybf2.com/20260425/jeIrdXXd/index.m3u8"
@@ -2423,22 +2426,22 @@
       "name": "大众资源",
       "type": 0,
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 597,
-      "rankScoreMs": 597,
+      "scoreMs": 537,
+      "rankScoreMs": 537,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 246,
-      "avgPlaybackMs": 351,
+      "searchMs": 300,
+      "avgPlaybackMs": 237,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://cdn.dzzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 397,
+      "connectivityMs": 215,
       "samples": [
         {
           "vodId": "50756",
           "name": "庆余年第二季粤语",
-          "detailMs": 88,
-          "playbackOpenMs": 497,
+          "detailMs": 74,
+          "playbackOpenMs": 300,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://cdn.dzzybf2.com/20260602/Jgi8E0Ra/index.m3u8"
@@ -2446,8 +2449,8 @@
         {
           "vodId": "48999",
           "name": "庆余年 第二季",
-          "detailMs": 79,
-          "playbackOpenMs": 38,
+          "detailMs": 77,
+          "playbackOpenMs": 23,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://cdn.dzzybf2.com/20260425/jeIrdXXd/index.m3u8"
@@ -2456,174 +2459,26 @@
     },
     {
       "platform": "android",
-      "key": "魔都资源采集网",
-      "name": "魔都资源采集网",
-      "type": 0,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 838,
-      "rankScoreMs": 838,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 343,
-      "avgPlaybackMs": 495,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 488,
-      "samples": [
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 192,
-          "playbackOpenMs": 282,
-          "playbackBytes": 101,
-          "playbackStatus": 200,
-          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
-        },
-        {
-          "vodId": "16302",
-          "name": "庆余年",
-          "detailMs": 472,
-          "playbackOpenMs": 43,
-          "playbackBytes": 101,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "macos",
-      "key": "魔都资源采集网",
-      "name": "魔都资源采集网",
-      "type": 0,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 838,
-      "rankScoreMs": 838,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 343,
-      "avgPlaybackMs": 495,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 488,
-      "samples": [
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 192,
-          "playbackOpenMs": 282,
-          "playbackBytes": 101,
-          "playbackStatus": 200,
-          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
-        },
-        {
-          "vodId": "16302",
-          "name": "庆余年",
-          "detailMs": 472,
-          "playbackOpenMs": 43,
-          "playbackBytes": 101,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "android",
-      "key": "森林专场",
-      "name": "森林 | 采集",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "scoreMs": 896,
-      "rankScoreMs": 896,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 285,
-      "avgPlaybackMs": 611,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://slapibf.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 740,
-      "samples": [
-        {
-          "vodId": "57097",
-          "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
-          "detailMs": 142,
-          "playbackOpenMs": 471,
-          "playbackBytes": 117,
-          "playbackStatus": 200,
-          "playbackUrl": "https://vip2.slslvip12.com/20230403/dR3xV7z5/index.m3u8"
-        },
-        {
-          "vodId": "34211",
-          "name": "「西门庆」抖音网红不雅视频流出~",
-          "detailMs": 158,
-          "playbackOpenMs": 450,
-          "playbackBytes": 118,
-          "playbackStatus": 200,
-          "playbackUrl": "https://1.mysqldata3202s4l.com/20221212/4d3GFThZ/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "macos",
-      "key": "森林专场",
-      "name": "森林 | 采集",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "scoreMs": 896,
-      "rankScoreMs": 896,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 285,
-      "avgPlaybackMs": 611,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://slapibf.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 740,
-      "samples": [
-        {
-          "vodId": "57097",
-          "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
-          "detailMs": 142,
-          "playbackOpenMs": 471,
-          "playbackBytes": 117,
-          "playbackStatus": 200,
-          "playbackUrl": "https://vip2.slslvip12.com/20230403/dR3xV7z5/index.m3u8"
-        },
-        {
-          "vodId": "34211",
-          "name": "「西门庆」抖音网红不雅视频流出~",
-          "detailMs": 158,
-          "playbackOpenMs": 450,
-          "playbackBytes": 118,
-          "playbackStatus": 200,
-          "playbackUrl": "https://1.mysqldata3202s4l.com/20221212/4d3GFThZ/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "android",
       "key": "玉兔",
       "name": "玉兔 | 采集",
       "type": 1,
       "api": "https://apiyutu.com/api.php/provide/vod/",
-      "scoreMs": 945,
-      "rankScoreMs": 945,
+      "scoreMs": 894,
+      "rankScoreMs": 894,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 204,
-      "avgPlaybackMs": 741,
+      "searchMs": 323,
+      "avgPlaybackMs": 571,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://apiyutu.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 746,
+      "connectivityMs": 629,
       "samples": [
         {
           "vodId": "339611",
           "name": "塌房泄密视频曝光庆余年二皇子刘瑞瑞与女子共度一宿.酒店啪啪视频曝光",
-          "detailMs": 121,
-          "playbackOpenMs": 551,
+          "detailMs": 116,
+          "playbackOpenMs": 427,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://lsbbf11.com/20261117/5VIs7Tdd/index.m3u8"
@@ -2631,8 +2486,8 @@
         {
           "vodId": "309566",
           "name": "陈紫函老公戴向宇被庆余年太子扮演者张昊唯爆出嫖娼录.音曝光团队紧急回应",
-          "detailMs": 117,
-          "playbackOpenMs": 693,
+          "detailMs": 113,
+          "playbackOpenMs": 486,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://lsbbf10.com/20260616/b0Fk33j1/index.m3u8"
@@ -2645,22 +2500,22 @@
       "name": "玉兔 | 采集",
       "type": 1,
       "api": "https://apiyutu.com/api.php/provide/vod/",
-      "scoreMs": 945,
-      "rankScoreMs": 945,
+      "scoreMs": 894,
+      "rankScoreMs": 894,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 204,
-      "avgPlaybackMs": 741,
+      "searchMs": 323,
+      "avgPlaybackMs": 571,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://apiyutu.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 746,
+      "connectivityMs": 629,
       "samples": [
         {
           "vodId": "339611",
           "name": "塌房泄密视频曝光庆余年二皇子刘瑞瑞与女子共度一宿.酒店啪啪视频曝光",
-          "detailMs": 121,
-          "playbackOpenMs": 551,
+          "detailMs": 116,
+          "playbackOpenMs": 427,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://lsbbf11.com/20261117/5VIs7Tdd/index.m3u8"
@@ -2668,8 +2523,8 @@
         {
           "vodId": "309566",
           "name": "陈紫函老公戴向宇被庆余年太子扮演者张昊唯爆出嫖娼录.音曝光团队紧急回应",
-          "detailMs": 117,
-          "playbackOpenMs": 693,
+          "detailMs": 113,
+          "playbackOpenMs": 486,
           "playbackBytes": 118,
           "playbackStatus": 206,
           "playbackUrl": "https://lsbbf10.com/20260616/b0Fk33j1/index.m3u8"
@@ -2682,22 +2537,22 @@
       "name": "155 | 采集",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod/",
-      "scoreMs": 1032,
-      "rankScoreMs": 1032,
+      "scoreMs": 920,
+      "rankScoreMs": 920,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 510,
-      "avgPlaybackMs": 522,
+      "searchMs": 382,
+      "avgPlaybackMs": 538,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://155api.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 40,
+      "connectivityMs": 44,
       "samples": [
         {
           "vodId": "162188",
           "name": "miuuuuu克庆-性爱舞蹈",
-          "detailMs": 212,
-          "playbackOpenMs": 490,
+          "detailMs": 186,
+          "playbackOpenMs": 571,
           "playbackBytes": 118,
           "playbackStatus": 200,
           "playbackUrl": "https://c.v155p.com/20260321/3ljZrcip/index.m3u8"
@@ -2705,8 +2560,8 @@
         {
           "vodId": "162190",
           "name": "miuuuuu克庆舞蹈",
-          "detailMs": 219,
-          "playbackOpenMs": 123,
+          "detailMs": 181,
+          "playbackOpenMs": 137,
           "playbackBytes": 118,
           "playbackStatus": 200,
           "playbackUrl": "https://c.v155p.com/20260321/fMPWnFKn/index.m3u8"
@@ -2719,22 +2574,22 @@
       "name": "155 | 采集",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod/",
-      "scoreMs": 1032,
-      "rankScoreMs": 1032,
+      "scoreMs": 920,
+      "rankScoreMs": 920,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 510,
-      "avgPlaybackMs": 522,
+      "searchMs": 382,
+      "avgPlaybackMs": 538,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://155api.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 40,
+      "connectivityMs": 44,
       "samples": [
         {
           "vodId": "162188",
           "name": "miuuuuu克庆-性爱舞蹈",
-          "detailMs": 212,
-          "playbackOpenMs": 490,
+          "detailMs": 186,
+          "playbackOpenMs": 571,
           "playbackBytes": 118,
           "playbackStatus": 200,
           "playbackUrl": "https://c.v155p.com/20260321/3ljZrcip/index.m3u8"
@@ -2742,8 +2597,8 @@
         {
           "vodId": "162190",
           "name": "miuuuuu克庆舞蹈",
-          "detailMs": 219,
-          "playbackOpenMs": 123,
+          "detailMs": 181,
+          "playbackOpenMs": 137,
           "playbackBytes": 118,
           "playbackStatus": 200,
           "playbackUrl": "https://c.v155p.com/20260321/fMPWnFKn/index.m3u8"
@@ -2752,26 +2607,100 @@
     },
     {
       "platform": "android",
+      "key": "森林专场",
+      "name": "森林 | 采集",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "scoreMs": 1122,
+      "rankScoreMs": 1122,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 443,
+      "avgPlaybackMs": 679,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://slapibf.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 691,
+      "samples": [
+        {
+          "vodId": "57097",
+          "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
+          "detailMs": 123,
+          "playbackOpenMs": 557,
+          "playbackBytes": 117,
+          "playbackStatus": 200,
+          "playbackUrl": "https://vip2.slslvip12.com/20230403/dR3xV7z5/index.m3u8"
+        },
+        {
+          "vodId": "34211",
+          "name": "「西门庆」抖音网红不雅视频流出~",
+          "detailMs": 126,
+          "playbackOpenMs": 552,
+          "playbackBytes": 118,
+          "playbackStatus": 206,
+          "playbackUrl": "https://1.mysqldata3202s4l.com/20221212/4d3GFThZ/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "macos",
+      "key": "森林专场",
+      "name": "森林 | 采集",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "scoreMs": 1122,
+      "rankScoreMs": 1122,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 443,
+      "avgPlaybackMs": 679,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://slapibf.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 691,
+      "samples": [
+        {
+          "vodId": "57097",
+          "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
+          "detailMs": 123,
+          "playbackOpenMs": 557,
+          "playbackBytes": 117,
+          "playbackStatus": 200,
+          "playbackUrl": "https://vip2.slslvip12.com/20230403/dR3xV7z5/index.m3u8"
+        },
+        {
+          "vodId": "34211",
+          "name": "「西门庆」抖音网红不雅视频流出~",
+          "detailMs": 126,
+          "playbackOpenMs": 552,
+          "playbackBytes": 118,
+          "playbackStatus": 206,
+          "playbackUrl": "https://1.mysqldata3202s4l.com/20221212/4d3GFThZ/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "android",
       "key": "zy_金鹰影视点主页切换源",
       "name": "🔰金鹰┃影视",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
-      "scoreMs": 1198,
-      "rankScoreMs": 1198,
+      "scoreMs": 1190,
+      "rankScoreMs": 1190,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 189,
-      "avgPlaybackMs": 1009,
+      "searchMs": 266,
+      "avgPlaybackMs": 924,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://jyzyapi.com/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 55,
+      "connectivityMs": 40,
       "samples": [
         {
           "vodId": "132479",
           "name": "庆余年之风起沧州",
-          "detailMs": 235,
-          "playbackOpenMs": 1398,
+          "detailMs": 122,
+          "playbackOpenMs": 1222,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hd.kuktxu.com/play/YerA40Ld/index.m3u8"
@@ -2779,8 +2708,8 @@
         {
           "vodId": "132931",
           "name": "庆余年之帝王业",
-          "detailMs": 153,
-          "playbackOpenMs": 232,
+          "detailMs": 144,
+          "playbackOpenMs": 360,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hd.kuktxu.com/play/PdyYw7wd/index.m3u8"
@@ -2793,22 +2722,22 @@
       "name": "🔰金鹰┃影视",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
-      "scoreMs": 1198,
-      "rankScoreMs": 1198,
+      "scoreMs": 1190,
+      "rankScoreMs": 1190,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 189,
-      "avgPlaybackMs": 1009,
+      "searchMs": 266,
+      "avgPlaybackMs": 924,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://jyzyapi.com/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 55,
+      "connectivityMs": 40,
       "samples": [
         {
           "vodId": "132479",
           "name": "庆余年之风起沧州",
-          "detailMs": 235,
-          "playbackOpenMs": 1398,
+          "detailMs": 122,
+          "playbackOpenMs": 1222,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hd.kuktxu.com/play/YerA40Ld/index.m3u8"
@@ -2816,8 +2745,8 @@
         {
           "vodId": "132931",
           "name": "庆余年之帝王业",
-          "detailMs": 153,
-          "playbackOpenMs": 232,
+          "detailMs": 144,
+          "playbackOpenMs": 360,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hd.kuktxu.com/play/PdyYw7wd/index.m3u8"
@@ -2826,100 +2755,26 @@
     },
     {
       "platform": "android",
-      "key": "魔都资源",
-      "name": "🤣魔都┃动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-      "scoreMs": 1385,
-      "rankScoreMs": 1385,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 382,
-      "avgPlaybackMs": 1003,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 295,
-      "samples": [
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 272,
-          "playbackOpenMs": 1278,
-          "playbackBytes": 101,
-          "playbackStatus": 200,
-          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
-        },
-        {
-          "vodId": "16302",
-          "name": "庆余年",
-          "detailMs": 413,
-          "playbackOpenMs": 43,
-          "playbackBytes": 101,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "macos",
-      "key": "魔都资源",
-      "name": "🤣魔都┃动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-      "scoreMs": 1385,
-      "rankScoreMs": 1385,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 382,
-      "avgPlaybackMs": 1003,
-      "sampleCount": 2,
-      "keyword": "庆余年",
-      "searchUrl": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 295,
-      "samples": [
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 272,
-          "playbackOpenMs": 1278,
-          "playbackBytes": 101,
-          "playbackStatus": 200,
-          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
-        },
-        {
-          "vodId": "16302",
-          "name": "庆余年",
-          "detailMs": 413,
-          "playbackOpenMs": 43,
-          "playbackBytes": 101,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "android",
       "key": "a红牛资源",
       "name": "🐂红牛┃采集",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "scoreMs": 1408,
-      "rankScoreMs": 1408,
+      "scoreMs": 1273,
+      "rankScoreMs": 1273,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 264,
-      "avgPlaybackMs": 1144,
+      "searchMs": 285,
+      "avgPlaybackMs": 988,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 288,
+      "connectivityMs": 318,
       "samples": [
         {
           "vodId": "90305",
           "name": "庆余年 第二季",
-          "detailMs": 195,
-          "playbackOpenMs": 1705,
+          "detailMs": 185,
+          "playbackOpenMs": 1395,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hn.bfvvs.com/play/PdyQyqPd/index.m3u8"
@@ -2927,8 +2782,8 @@
         {
           "vodId": "171724",
           "name": "庆余年之风起沧州",
-          "detailMs": 176,
-          "playbackOpenMs": 212,
+          "detailMs": 161,
+          "playbackOpenMs": 234,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hn.bfvvs.com/play/xbox4YLd/index.m3u8"
@@ -2941,22 +2796,22 @@
       "name": "🐂红牛┃采集",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "scoreMs": 1408,
-      "rankScoreMs": 1408,
+      "scoreMs": 1273,
+      "rankScoreMs": 1273,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 264,
-      "avgPlaybackMs": 1144,
+      "searchMs": 285,
+      "avgPlaybackMs": 988,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://www.hongniuzy2.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 288,
+      "connectivityMs": 318,
       "samples": [
         {
           "vodId": "90305",
           "name": "庆余年 第二季",
-          "detailMs": 195,
-          "playbackOpenMs": 1705,
+          "detailMs": 185,
+          "playbackOpenMs": 1395,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hn.bfvvs.com/play/PdyQyqPd/index.m3u8"
@@ -2964,8 +2819,8 @@
         {
           "vodId": "171724",
           "name": "庆余年之风起沧州",
-          "detailMs": 176,
-          "playbackOpenMs": 212,
+          "detailMs": 161,
+          "playbackOpenMs": 234,
           "playbackBytes": 4096,
           "playbackStatus": 206,
           "playbackUrl": "https://hn.bfvvs.com/play/xbox4YLd/index.m3u8"
@@ -2974,26 +2829,174 @@
     },
     {
       "platform": "android",
+      "key": "魔都资源",
+      "name": "🤣魔都┃动漫",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "scoreMs": 1439,
+      "rankScoreMs": 1439,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 326,
+      "avgPlaybackMs": 1113,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 280,
+      "samples": [
+        {
+          "vodId": "16636",
+          "name": "庆余年第一季",
+          "detailMs": 141,
+          "playbackOpenMs": 1909,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
+        },
+        {
+          "vodId": "16302",
+          "name": "庆余年",
+          "detailMs": 149,
+          "playbackOpenMs": 26,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "macos",
+      "key": "魔都资源",
+      "name": "🤣魔都┃动漫",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
+      "scoreMs": 1439,
+      "rankScoreMs": 1439,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 326,
+      "avgPlaybackMs": 1113,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 280,
+      "samples": [
+        {
+          "vodId": "16636",
+          "name": "庆余年第一季",
+          "detailMs": 141,
+          "playbackOpenMs": 1909,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
+        },
+        {
+          "vodId": "16302",
+          "name": "庆余年",
+          "detailMs": 149,
+          "playbackOpenMs": 26,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "android",
+      "key": "魔都资源采集网",
+      "name": "魔都资源采集网",
+      "type": 0,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+      "scoreMs": 1639,
+      "rankScoreMs": 1639,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 424,
+      "avgPlaybackMs": 1215,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 277,
+      "samples": [
+        {
+          "vodId": "16636",
+          "name": "庆余年第一季",
+          "detailMs": 179,
+          "playbackOpenMs": 2075,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
+        },
+        {
+          "vodId": "16302",
+          "name": "庆余年",
+          "detailMs": 148,
+          "playbackOpenMs": 27,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "macos",
+      "key": "魔都资源采集网",
+      "name": "魔都资源采集网",
+      "type": 0,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
+      "scoreMs": 1639,
+      "rankScoreMs": 1639,
+      "qualityBoostMs": 0,
+      "preferredPattern": "",
+      "searchMs": 424,
+      "avgPlaybackMs": 1215,
+      "sampleCount": 2,
+      "keyword": "庆余年",
+      "searchUrl": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 277,
+      "samples": [
+        {
+          "vodId": "16636",
+          "name": "庆余年第一季",
+          "detailMs": 179,
+          "playbackOpenMs": 2075,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240720/VrFtPiml/index.m3u8"
+        },
+        {
+          "vodId": "16302",
+          "name": "庆余年",
+          "detailMs": 148,
+          "playbackOpenMs": 27,
+          "playbackBytes": 101,
+          "playbackStatus": 206,
+          "playbackUrl": "https://play.modujx13.com/20240721/PmYCNEBT/index.m3u8"
+        }
+      ]
+    },
+    {
+      "platform": "android",
       "key": "大地",
       "name": "大地 | 采集",
       "type": 0,
       "api": "https://dadiapi.com/apple_m3u8.php",
-      "scoreMs": 1724,
-      "rankScoreMs": 1724,
+      "scoreMs": 1987,
+      "rankScoreMs": 1987,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 960,
-      "avgPlaybackMs": 764,
+      "searchMs": 1140,
+      "avgPlaybackMs": 847,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://dadiapi.com/apple_m3u8.php?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 298,
+      "connectivityMs": 308,
       "samples": [
         {
           "vodId": "106407",
           "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
-          "detailMs": 252,
-          "playbackOpenMs": 563,
+          "detailMs": 229,
+          "playbackOpenMs": 645,
           "playbackBytes": 143,
           "playbackStatus": 206,
           "playbackUrl": "https://vip5.dadiv261209.com/20230410/R3ns3xm8/index.m3u8"
@@ -3001,8 +3004,8 @@
         {
           "vodId": "5800",
           "name": "重慶操極品身材的嫩妹完整版",
-          "detailMs": 258,
-          "playbackOpenMs": 454,
+          "detailMs": 246,
+          "playbackOpenMs": 573,
           "playbackBytes": 145,
           "playbackStatus": 206,
           "playbackUrl": "https://2.ddyunb20251018.com/20190706/4VjNXl1W/index.m3u8"
@@ -3015,22 +3018,22 @@
       "name": "大地 | 采集",
       "type": 0,
       "api": "https://dadiapi.com/apple_m3u8.php",
-      "scoreMs": 1724,
-      "rankScoreMs": 1724,
+      "scoreMs": 1987,
+      "rankScoreMs": 1987,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 960,
-      "avgPlaybackMs": 764,
+      "searchMs": 1140,
+      "avgPlaybackMs": 847,
       "sampleCount": 2,
       "keyword": "庆余年",
       "searchUrl": "https://dadiapi.com/apple_m3u8.php?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 298,
+      "connectivityMs": 308,
       "samples": [
         {
           "vodId": "106407",
           "name": "庆公子约苗条大长腿小姐姐,洗完澡舔屌口交,扛起双腿激情猛操",
-          "detailMs": 252,
-          "playbackOpenMs": 563,
+          "detailMs": 229,
+          "playbackOpenMs": 645,
           "playbackBytes": 143,
           "playbackStatus": 206,
           "playbackUrl": "https://vip5.dadiv261209.com/20230410/R3ns3xm8/index.m3u8"
@@ -3038,8 +3041,8 @@
         {
           "vodId": "5800",
           "name": "重慶操極品身材的嫩妹完整版",
-          "detailMs": 258,
-          "playbackOpenMs": 454,
+          "detailMs": 246,
+          "playbackOpenMs": 573,
           "playbackBytes": 145,
           "playbackStatus": 206,
           "playbackUrl": "https://2.ddyunb20251018.com/20190706/4VjNXl1W/index.m3u8"
@@ -3048,113 +3051,75 @@
     },
     {
       "platform": "android",
-      "key": "辣椒",
-      "name": "辣椒 | 采集",
-      "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/",
-      "scoreMs": 1800,
-      "rankScoreMs": 1800,
+      "key": "如意资源网",
+      "name": "如意资源网",
+      "type": 0,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/",
+      "scoreMs": 2369,
+      "rankScoreMs": 2369,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1098,
-      "avgPlaybackMs": 702,
-      "sampleCount": 1,
+      "searchMs": 1594,
+      "avgPlaybackMs": 775,
+      "sampleCount": 2,
       "keyword": "庆余年",
-      "searchUrl": "https://apilj.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 325,
+      "searchUrl": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 770,
       "samples": [
         {
-          "vodId": "234397",
-          "name": "[MMDR-18] 原神克庆爆操波性骚女，巨乳狂颤内射沦陷",
-          "detailMs": 247,
-          "playbackOpenMs": 455,
-          "playbackBytes": 118,
+          "vodId": "8148",
+          "name": "庆余年第二季",
+          "detailMs": 345,
+          "playbackOpenMs": 805,
+          "playbackBytes": 96,
           "playbackStatus": 200,
-          "playbackUrl": "https://2609.lajiao2026.com/20260908/vNbpLrz7/index.m3u8"
+          "playbackUrl": "https://cdn3.ryplay3.com/20240807/5853_88295498/index.m3u8"
+        },
+        {
+          "vodId": "2738",
+          "name": "庆余年第一季",
+          "detailMs": 353,
+          "playbackOpenMs": 46,
+          "playbackBytes": 96,
+          "playbackStatus": 200,
+          "playbackUrl": "https://cdn3.ryplay3.com/20240811/10338_99303d06/index.m3u8"
         }
       ]
     },
     {
       "platform": "macos",
-      "key": "辣椒",
-      "name": "辣椒 | 采集",
-      "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/",
-      "scoreMs": 1800,
-      "rankScoreMs": 1800,
+      "key": "如意资源网",
+      "name": "如意资源网",
+      "type": 0,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/",
+      "scoreMs": 2369,
+      "rankScoreMs": 2369,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1098,
-      "avgPlaybackMs": 702,
-      "sampleCount": 1,
+      "searchMs": 1594,
+      "avgPlaybackMs": 775,
+      "sampleCount": 2,
       "keyword": "庆余年",
-      "searchUrl": "https://apilj.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 325,
+      "searchUrl": "https://cj.rycjapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 770,
       "samples": [
         {
-          "vodId": "234397",
-          "name": "[MMDR-18] 原神克庆爆操波性骚女，巨乳狂颤内射沦陷",
-          "detailMs": 247,
-          "playbackOpenMs": 455,
-          "playbackBytes": 118,
+          "vodId": "8148",
+          "name": "庆余年第二季",
+          "detailMs": 345,
+          "playbackOpenMs": 805,
+          "playbackBytes": 96,
           "playbackStatus": 200,
-          "playbackUrl": "https://2609.lajiao2026.com/20260908/vNbpLrz7/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "android",
-      "key": "量子_db72a0",
-      "name": "量子 | 采集",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/",
-      "scoreMs": 2244,
-      "rankScoreMs": 2244,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 1079,
-      "avgPlaybackMs": 1165,
-      "sampleCount": 1,
-      "keyword": "庆余年",
-      "searchUrl": "https://lzzyapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 383,
-      "samples": [
+          "playbackUrl": "https://cdn3.ryplay3.com/20240807/5853_88295498/index.m3u8"
+        },
         {
-          "vodId": "79951",
-          "name": "大秦赋[电影解说]",
-          "detailMs": 295,
-          "playbackOpenMs": 870,
+          "vodId": "2738",
+          "name": "庆余年第一季",
+          "detailMs": 353,
+          "playbackOpenMs": 46,
           "playbackBytes": 96,
-          "playbackStatus": 206,
-          "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
-        }
-      ]
-    },
-    {
-      "platform": "macos",
-      "key": "量子_25f5de",
-      "name": "量子 | 采集",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/",
-      "scoreMs": 2244,
-      "rankScoreMs": 2244,
-      "qualityBoostMs": 0,
-      "preferredPattern": "",
-      "searchMs": 1079,
-      "avgPlaybackMs": 1165,
-      "sampleCount": 1,
-      "keyword": "庆余年",
-      "searchUrl": "https://lzzyapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 383,
-      "samples": [
-        {
-          "vodId": "79951",
-          "name": "大秦赋[电影解说]",
-          "detailMs": 295,
-          "playbackOpenMs": 870,
-          "playbackBytes": 96,
-          "playbackStatus": 206,
-          "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
+          "playbackStatus": 200,
+          "playbackUrl": "https://cdn3.ryplay3.com/20240811/10338_99303d06/index.m3u8"
         }
       ]
     },
@@ -3164,22 +3129,22 @@
       "name": "🦚量子┃采集",
       "type": 0,
       "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 2406,
-      "rankScoreMs": 2406,
+      "scoreMs": 2580,
+      "rankScoreMs": 2580,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1426,
-      "avgPlaybackMs": 980,
+      "searchMs": 2226,
+      "avgPlaybackMs": 354,
       "sampleCount": 1,
       "keyword": "庆余年",
       "searchUrl": "https://cj.lziapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 679,
+      "connectivityMs": 488,
       "samples": [
         {
           "vodId": "79951",
           "name": "大秦赋[电影解说]",
-          "detailMs": 254,
-          "playbackOpenMs": 726,
+          "detailMs": 221,
+          "playbackOpenMs": 133,
           "playbackBytes": 96,
           "playbackStatus": 206,
           "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
@@ -3192,22 +3157,22 @@
       "name": "🦚量子┃采集",
       "type": 0,
       "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 2406,
-      "rankScoreMs": 2406,
+      "scoreMs": 2580,
+      "rankScoreMs": 2580,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1426,
-      "avgPlaybackMs": 980,
+      "searchMs": 2226,
+      "avgPlaybackMs": 354,
       "sampleCount": 1,
       "keyword": "庆余年",
       "searchUrl": "https://cj.lziapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 679,
+      "connectivityMs": 488,
       "samples": [
         {
           "vodId": "79951",
           "name": "大秦赋[电影解说]",
-          "detailMs": 254,
-          "playbackOpenMs": 726,
+          "detailMs": 221,
+          "playbackOpenMs": 133,
           "playbackBytes": 96,
           "playbackStatus": 206,
           "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
@@ -3216,85 +3181,67 @@
     },
     {
       "platform": "android",
-      "key": "aqy",
-      "name": "aqy",
-      "type": 0,
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 3558,
-      "rankScoreMs": 3558,
+      "key": "量子_883eaa",
+      "name": "影视 • 量子[直连]",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+      "scoreMs": 2822,
+      "rankScoreMs": 2822,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1642,
-      "avgPlaybackMs": 1916,
-      "sampleCount": 2,
+      "searchMs": 1216,
+      "avgPlaybackMs": 1606,
+      "sampleCount": 1,
       "keyword": "庆余年",
-      "searchUrl": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 988,
+      "searchUrl": "https://lzzyapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 408,
       "samples": [
         {
-          "vodId": "55212",
-          "name": "庆余年第二季",
-          "detailMs": 421,
-          "playbackOpenMs": 283,
-          "playbackBytes": 4096,
+          "vodId": "79951",
+          "name": "大秦赋[电影解说]",
+          "detailMs": 282,
+          "playbackOpenMs": 1324,
+          "playbackBytes": 96,
           "playbackStatus": 206,
-          "playbackUrl": "https://play.ly166.com:65/videos/20250722/687f3d0b80eee9b955fe6960/e08efg/index.m3u8"
-        },
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 588,
-          "playbackOpenMs": 2539,
-          "playbackBytes": 4096,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.ly166.com:65/videos/20250722/687f543f80eee9b95510c5ad/2gff8g/index.m3u8"
+          "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
         }
       ]
     },
     {
       "platform": "macos",
-      "key": "aqy",
-      "name": "aqy",
-      "type": 0,
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/",
-      "scoreMs": 3558,
-      "rankScoreMs": 3558,
+      "key": "量子_c7165f",
+      "name": "影视 • 量子[直连]",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
+      "scoreMs": 2822,
+      "rankScoreMs": 2822,
       "qualityBoostMs": 0,
       "preferredPattern": "",
-      "searchMs": 1642,
-      "avgPlaybackMs": 1916,
-      "sampleCount": 2,
+      "searchMs": 1216,
+      "avgPlaybackMs": 1606,
+      "sampleCount": 1,
       "keyword": "庆余年",
-      "searchUrl": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
-      "connectivityMs": 988,
+      "searchUrl": "https://lzzyapi.com/api.php/provide/vod/?ac=videolist&wd=%E5%BA%86%E4%BD%99%E5%B9%B4",
+      "connectivityMs": 408,
       "samples": [
         {
-          "vodId": "55212",
-          "name": "庆余年第二季",
-          "detailMs": 421,
-          "playbackOpenMs": 283,
-          "playbackBytes": 4096,
+          "vodId": "79951",
+          "name": "大秦赋[电影解说]",
+          "detailMs": 282,
+          "playbackOpenMs": 1324,
+          "playbackBytes": 96,
           "playbackStatus": 206,
-          "playbackUrl": "https://play.ly166.com:65/videos/20250722/687f3d0b80eee9b955fe6960/e08efg/index.m3u8"
-        },
-        {
-          "vodId": "16636",
-          "name": "庆余年第一季",
-          "detailMs": 588,
-          "playbackOpenMs": 2539,
-          "playbackBytes": 4096,
-          "playbackStatus": 206,
-          "playbackUrl": "https://play.ly166.com:65/videos/20250722/687f543f80eee9b95510c5ad/2gff8g/index.m3u8"
+          "playbackUrl": "https://v.cdnlz18.com/20240104/8788_b5f5cca5/index.m3u8"
         }
       ]
     }
   ],
-  "fastSites": 24,
-  "fastHttpSites": 14,
-  "fastMeasuredSites": 13,
+  "fastSites": 23,
+  "fastHttpSites": 13,
+  "fastMeasuredSites": 12,
   "fastJarSites": 10,
-  "macosFastSites": 24,
-  "macosFastHttpSites": 14,
-  "macosFastMeasuredSites": 13,
+  "macosFastSites": 23,
+  "macosFastHttpSites": 13,
+  "macosFastMeasuredSites": 12,
   "macosFastJavaScriptSites": 10
 }
